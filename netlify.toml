@@ -1,5 +1,6 @@
 [[redirects]]
-  from = "/*"
-    to = "https://gstem-demo.pages.dev/:splat"
-      status = 200
-        force = true
+from = "/*"
+to = "https://gstem-demo.pages.dev/:splat"
+status = 200
+force = true
+headers = {Origin = "https://gstem-demo.pages.dev"}
